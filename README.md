@@ -1,4 +1,4 @@
-# Balaguru B — Animated Portfolio + Gmail Contact Form
+# Balaguru B  + Gmail Contact Form
 
 This project includes your existing animated portfolio and a Node.js backend that sends contact form messages to your Gmail using Nodemailer. The website design is retained.
 
